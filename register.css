@@ -1,0 +1,181 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#f5f7fa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:40px 20px;
+
+}
+
+.container{
+
+    width:100%;
+    max-width:900px;
+
+}
+
+.card{
+
+    background:#ffffff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+}
+
+.card-header{
+
+    background:#0d6efd;
+    color:#ffffff;
+    text-align:center;
+    padding:22px;
+
+}
+
+.card-header h2{
+
+    font-size:30px;
+    font-weight:600;
+
+}
+
+.card-body{
+
+    padding:35px;
+
+}
+
+.row{
+
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+
+}
+
+.three-column .input-group{
+
+    flex:1;
+
+}
+
+.input-group{
+
+    flex:1;
+    display:flex;
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    font-weight:600;
+    margin-bottom:8px;
+    color:#333;
+
+}
+
+.input-group input,
+.input-group select{
+
+    padding:12px 15px;
+    border:1px solid #cccccc;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    border-color:#0d6efd;
+    box-shadow:0 0 6px rgba(13,110,253,0.25);
+
+}
+
+.button-area{
+
+    text-align:center;
+    margin-top:30px;
+
+}
+
+.button-area button{
+
+    background:#0d6efd;
+    color:#ffffff;
+    border:none;
+    padding:13px 50px;
+    border-radius:6px;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+.button-area button:hover{
+
+    background:#0b5ed7;
+
+}
+
+.login-link{
+
+    margin-top:20px;
+    text-align:center;
+    font-size:15px;
+
+}
+
+.login-link a{
+
+    color:#0d6efd;
+    text-decoration:none;
+    font-weight:600;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+@media(max-width:768px){
+
+    .row{
+
+        flex-direction:column;
+
+    }
+
+    .card-body{
+
+        padding:25px;
+
+    }
+
+    .card-header h2{
+
+        font-size:24px;
+
+    }
+
+    .button-area button{
+
+        width:100%;
+
+    }
+
+}

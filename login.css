@@ -1,0 +1,161 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:#f5f7fa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+
+}
+
+.container{
+
+    width:100%;
+    max-width:450px;
+
+}
+
+.card{
+
+    background:#ffffff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+}
+
+.card-header{
+
+    background:#198754;
+    color:#ffffff;
+    text-align:center;
+    padding:22px;
+
+}
+
+.card-header h2{
+
+    font-size:28px;
+    font-weight:600;
+
+}
+
+.card-body{
+
+    padding:35px;
+
+}
+
+.input-group{
+
+    display:flex;
+    flex-direction:column;
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+    font-weight:600;
+    color:#333;
+
+}
+
+.input-group input{
+
+    padding:12px 15px;
+    border:1px solid #cccccc;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+
+}
+
+.input-group input:focus{
+
+    border-color:#198754;
+    box-shadow:0 0 6px rgba(25,135,84,.25);
+
+}
+
+.button-area{
+
+    text-align:center;
+    margin-top:30px;
+
+}
+
+.button-area button{
+
+    background:#198754;
+    color:#ffffff;
+    border:none;
+    padding:13px 50px;
+    border-radius:6px;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+.button-area button:hover{
+
+    background:#157347;
+
+}
+
+.register-link{
+
+    text-align:center;
+    margin-top:20px;
+    font-size:15px;
+
+}
+
+.register-link a{
+
+    text-decoration:none;
+    color:#198754;
+    font-weight:600;
+
+}
+
+.register-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+@media(max-width:576px){
+
+    .card-body{
+
+        padding:25px;
+
+    }
+
+    .card-header h2{
+
+        font-size:24px;
+
+    }
+
+    .button-area button{
+
+        width:100%;
+
+    }
+
+}
